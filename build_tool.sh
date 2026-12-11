@@ -93,7 +93,6 @@ LOCALVERSION=-$date  "
 
 
 
-cd kernel
 cleanbuild
 cp ./out/arch/arm64/boot/Image.gz-dtb Image.gz-dtb
 cd ..
